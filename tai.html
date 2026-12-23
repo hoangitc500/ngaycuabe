@@ -1,0 +1,16 @@
+<!doctype html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tải Ngày Của Bé</title>
+<meta name="robots" content="noindex">
+<script src="links.js"></script>
+<script>
+// Đích của mã QR. Máy nào có link cửa hàng thì tới thẳng cửa hàng đó, chưa có thì về phần tải ở trang chủ.
+const kind = /android/i.test(navigator.userAgent) ? "android" : /iphone|ipad|ipod/i.test(navigator.userAgent) ? "ios" : "";
+location.replace((window.STORE_LINKS || {})[kind] || "index.html#tai");
+</script>
+</head>
+<body><p><a href="index.html#tai">Mở trang tải Ngày Của Bé</a></p></body>
+</html>

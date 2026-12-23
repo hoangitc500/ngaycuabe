@@ -1,0 +1,104 @@
+:root{
+  --night:#1b1520; --night-2:#2b1f2a; --clay:#a4502f; --clay-deep:#8a3f22;
+  --ink:#2a1b16; --ink-2:#6a544b; --paper:#fffaf6; --line:#ead9ce;
+  --feed:#b85a3f; --bottle:#2f6fb3; --diaper:#2e8a6e; --sleep:#4b4fa8; --mother:#b0456e;
+  --display:"Bricolage Grotesque",system-ui,sans-serif; --body:"Be Vietnam Pro",system-ui,sans-serif;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:7rem;-webkit-text-size-adjust:100%}
+body{margin:0;font-family:var(--body);font-size:1.0625rem;line-height:1.65;color:var(--ink);background:var(--night)}
+img{display:block;max-width:100%;height:auto}
+a{color:inherit}
+:focus-visible{outline:3px solid #f0957a;outline-offset:3px;border-radius:6px}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+h1,h2{font-family:var(--display);font-weight:700;line-height:1.12;letter-spacing:-.015em;text-wrap:balance;margin:0}
+h2{font-size:clamp(1.9rem,4.4vw,3.1rem)}
+p{margin:0;max-width:34rem;text-wrap:pretty}
+.skip{position:absolute;left:-999px}.skip:focus{left:1rem;top:1rem;background:#fff;padding:.5rem 1rem;z-index:20}
+
+/* Thanh 24 giờ: đi theo suốt trang, kim chỉ giờ của phần đang đọc */
+.top{position:sticky;top:0;z-index:10;background:var(--night);color:#f7e9e1}
+.bar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-family:var(--display);font-weight:700;font-size:1.1rem;text-decoration:none}
+.brand img{width:34px;height:34px;border-radius:9px}
+.get{font-weight:600;font-size:.95rem;text-decoration:none;background:#f7e9e1;color:var(--ink);padding:.6rem 1.1rem;border-radius:99px;white-space:nowrap}
+.day{position:relative;height:22px;background:#120d16;overflow:hidden}
+.day i{position:absolute;top:7px;height:8px;border-radius:4px;background:var(--c);left:calc(var(--s)/24*100%);width:max(4px,calc(var(--l)/24*100%))}
+.hand{position:absolute;top:0;bottom:0;left:calc(var(--at,2.23)/24*100%);width:3px;margin-left:-1px;background:#fff;transition:left .6s cubic-bezier(.3,.7,.2,1)}
+
+/* Màu nền đi theo màu trời trong ngày */
+.part{padding:clamp(4rem,9vw,7.5rem) 0}
+.hero{background:linear-gradient(#1b1520,#2b1c2c 62%,#5e3440);color:#f7e9e1;padding-top:clamp(2.5rem,6vw,5rem);padding-bottom:0;overflow:hidden}
+.dawn{background:linear-gradient(#5e3440,#f0b79c 11rem,#fbe3d6 24rem,var(--paper));padding-top:14rem}
+.noon{background:var(--paper)}
+.after{background:linear-gradient(var(--paper),#fdeef0)}
+.dusk{background:linear-gradient(#fdeef0,#e7dcec 60%,#cdbfe0)}
+.belly{background:#fff}
+.late{background:var(--night-2);color:#f7e9e1}
+
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,6vw,5rem);align-items:center}
+.flip>:first-child{order:2}
+.when{display:block;font-family:var(--display);font-weight:600;font-size:1.15rem;color:var(--clay);margin-bottom:.7rem;font-variant-numeric:tabular-nums}
+.copy>p{margin-top:1.2rem;color:var(--ink-2)}
+.late .copy>p,.hero .copy>p{color:#d9c5be}
+
+.hero h1{font-size:clamp(2.5rem,6.6vw,4.7rem)}
+.hero .when{color:#f0a98f}
+.hero .split{align-items:end}
+.hero .copy{padding-bottom:clamp(3rem,8vw,7rem)}
+.hero .lead{font-size:1.2rem}
+
+.phone{width:min(300px,78vw);margin-inline:auto;border-radius:46px;padding:9px;background:#0d090f;box-shadow:0 30px 60px -20px rgb(42 20 20/.45)}
+.phone img{border-radius:38px;width:100%}
+.hero .phone{margin-bottom:-7rem;width:min(330px,80vw);box-shadow:0 0 0 1px #5a4350,0 40px 90px #0008}
+
+.stores{display:flex;flex-wrap:wrap;gap:.8rem;margin-top:2rem}
+.store{display:flex;align-items:center;gap:.8rem;min-height:60px;padding:.55rem 1.4rem .55rem 1.1rem;border-radius:16px;background:#fff;color:var(--ink);text-decoration:none;line-height:1.25;border:1.5px solid transparent}
+.store svg{width:26px;height:26px;flex:none}
+.store b{display:block;font-size:1.08rem}.store small{font-size:.85rem}
+a.store:hover,.get:hover{background:#ffe6da}
+.store.soon{background:transparent;color:inherit;border-color:#ffffff55}
+
+/* Câu nói tách thành ba lần ghi */
+.say{margin:0}
+.say blockquote{margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;font-weight:600}
+.say mark{background:none;color:var(--c);text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:6px}
+.log{list-style:none;margin:1.8rem 0 0;padding:0;background:#fff;border-radius:22px;box-shadow:0 14px 40px -22px #7a3a2255}
+.log li{display:flex;gap:1rem;align-items:baseline;padding:1rem 1.3rem}
+.log li+li{border-top:1px solid var(--line)}
+.log span{width:.7rem;height:.7rem;border-radius:50%;background:var(--c);flex:none}
+.log time{margin-left:auto;color:var(--ink-2);font-variant-numeric:tabular-nums}
+
+.kinds{list-style:none;padding:0;margin:1.7rem 0 0;display:grid;grid-template-columns:1fr 1fr;column-gap:2rem;max-width:34rem}
+.kinds li{padding:.6rem 0;border-bottom:1px solid var(--line);font-weight:500}
+.note{font-size:.95rem}
+
+.does{margin:1.7rem 0 0;padding:0;max-width:34rem}
+.does dt{font-weight:600}.does dd{margin:0 0 1rem;color:var(--ink-2)}
+
+.promise{display:grid;grid-template-columns:repeat(3,1fr);gap:2rem;margin-top:2.6rem}
+.promise h3{font-size:1.15rem;margin:0 0 .3rem}.promise p{color:#d9c5be;font-size:1rem}
+
+.faq{max-width:46rem;margin-top:2rem}
+.faq details{border-bottom:1px solid #ffffff2e}
+.faq summary{cursor:pointer;font-weight:600;padding:1.05rem 0;min-height:44px}
+.faq details p{padding:0 0 1.2rem;color:#d9c5be;max-width:none}
+.end{margin-top:clamp(4rem,9vw,7rem)}
+footer{background:var(--night);color:#cdb9b3;padding:2rem 0 3rem;font-size:.95rem}
+footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-between}
+
+.doc{background:var(--paper);padding:3rem 0 5rem}
+.doc h1{font-size:clamp(2rem,5vw,3rem)}.doc h2{font-size:1.4rem;margin:2.4rem 0 .7rem}
+.doc p,.doc li{max-width:44rem}.doc p+p{margin-top:.8rem}
+.doc .scroll{overflow-x:auto}.doc table{border-collapse:collapse;min-width:640px}
+.doc th,.doc td{text-align:left;vertical-align:top;padding:.7rem 1rem .7rem 0;border-bottom:1px solid var(--line)}
+
+@media (max-width:800px){
+  .split{grid-template-columns:minmax(0,1fr)}
+  .flip>:first-child{order:0}
+  .hero .copy{padding-bottom:1rem}
+  .promise{grid-template-columns:1fr;gap:1.4rem}
+  .kinds{column-gap:1.2rem}
+}
+@media (max-width:420px){.store{flex:1 1 100%}}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.hand{transition:none}}

@@ -28,16 +28,15 @@ p{margin:0;max-width:34rem;text-wrap:pretty}
 
 /* Màu nền đi theo màu trời trong ngày */
 .part{padding:clamp(4rem,9vw,7.5rem) 0}
-.hero{background:linear-gradient(#1b1520,#2b1c2c 62%,#5e3440);color:#f7e9e1;padding-top:clamp(2.5rem,6vw,5rem);padding-bottom:0;overflow:hidden}
+.hero{background:linear-gradient(#1b1520,#2b1c2c);color:#f7e9e1;padding-top:clamp(2.5rem,6vw,5rem);padding-bottom:0;overflow:hidden}
 .dawn{background:linear-gradient(#5e3440,#f0b79c 11rem,#fbe3d6 24rem,var(--paper));padding-top:14rem}
 .noon{background:var(--paper)}
 .after{background:linear-gradient(var(--paper),#fdeef0)}
 .pair{display:grid;grid-template-columns:1fr 1fr;gap:clamp(2.5rem,7vw,6rem)}
 .pair>div{display:flex;flex-direction:column}
-.pair h2{font-size:clamp(1.7rem,3.2vw,2.3rem)}.pair p{margin:.9rem 0 2.2rem;color:var(--ink-2)}
+.pair h3{font-size:clamp(1.5rem,2.6vw,1.9rem)}.pair p{margin:.9rem 0 2.2rem;color:var(--ink-2)}
 .peek{height:430px;overflow:hidden;border-radius:46px 46px 0 0;padding-bottom:0;margin-top:auto;box-shadow:none}
 .peek img{border-radius:38px 38px 0 0}
-.dusk{background:linear-gradient(#fdeef0,#e7dcec 60%,#cdbfe0)}
 .late{background:var(--night-2);color:#f7e9e1}
 
 .split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(2rem,6vw,5rem);align-items:center}
@@ -77,6 +76,37 @@ nav a,footer a{text-decoration:none}nav a:hover,footer a:hover{text-decoration:u
 .groups span{color:var(--ink-2);font-size:1rem}
 .groups ul{list-style:none;margin:0;padding:0}
 .groups li{padding:.5rem 0;border-top:1px solid var(--line);font-size:1rem;line-height:1.45}
+
+/* Vấn đề: bốn câu hỏi, mỗi câu dẫn tới phần trả lời */
+.trouble{background:linear-gradient(#2b1c2c,#5e3440);color:#f7e9e1}
+.trouble h2{max-width:17em}
+.asks{list-style:none;margin:2.6rem 0 0;padding:0}
+.asks a{display:grid;grid-template-columns:13rem 1fr;gap:.2rem 2rem;align-items:baseline;padding:1.25rem 0;border-top:1px solid #ffffff2e;text-decoration:none}
+.asks li:last-child a{border-bottom:1px solid #ffffff2e}
+.asks span{color:#f0a98f}
+.asks q{font-family:var(--display);font-weight:600;font-size:clamp(1.4rem,3.3vw,2.2rem);line-height:1.25;quotes:"“" "”"}
+.asks a:hover q{text-decoration:underline;text-decoration-thickness:2px;text-underline-offset:6px}
+.trouble .scatter{margin-top:2.6rem;font-size:1.2rem;max-width:42rem;color:#ecd9d1}
+.go{display:inline-flex;align-items:center;min-height:52px;margin-top:2rem;padding:0 1.6rem;border-radius:99px;background:#f7e9e1;color:var(--ink);font-weight:600;text-decoration:none}
+.go:hover{background:#ffe6da}
+.hero .stores{margin-top:1.2rem}
+
+.steps{list-style:none;counter-reset:n;margin:2.2rem 0 0;padding:0}
+.steps li{counter-increment:n;position:relative;padding:0 0 1.7rem 3.6rem}
+.steps li::before{content:counter(n);position:absolute;left:0;top:0;width:2.4rem;height:2.4rem;border-radius:50%;display:grid;place-items:center;background:var(--clay);color:#fff;font-family:var(--display);font-weight:700}
+.steps li:not(:last-child)::after{content:"";position:absolute;left:1.2rem;top:2.8rem;bottom:.4rem;width:2px;margin-left:-1px;background:#d9a78f}
+.steps h3,.answer h3,.pair h3{margin:0;font-family:var(--display);line-height:1.2;text-wrap:balance}
+.steps h3{font-size:1.35rem;padding-top:.35rem}
+.steps p{margin-top:.35rem;color:var(--ink-2)}
+
+.lead-in{margin-bottom:clamp(2.6rem,6vw,4.5rem)}
+.answer{scroll-margin-top:7rem}
+.answer+.answer{margin-top:clamp(4rem,9vw,7rem)}
+.answer h3{font-size:clamp(1.6rem,3.2vw,2.3rem)}
+.answer .peek{margin-top:0;height:460px}
+.phone.peek{border-radius:46px 46px 0 0;box-shadow:0 1px 0 var(--line)}
+.phone.peek img{border-radius:38px 38px 0 0}
+.under{margin-top:.9rem;color:var(--ink-2)}
 
 /* Câu nói tách thành ba lần ghi */
 .say{margin:0}
@@ -126,6 +156,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-be
   .flip>:first-child{order:0}
   .hero .copy{padding-bottom:1rem}
   nav{display:none}
+  .asks a{grid-template-columns:1fr}
+  .answer .peek{height:360px}
   .pair{grid-template-columns:1fr}.hint{display:block}
   footer{padding-bottom:5.5rem}
   .groups{grid-template-columns:1fr 1fr;gap:0 1.6rem}

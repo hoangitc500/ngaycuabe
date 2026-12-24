@@ -17,14 +17,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap">
-<link rel="stylesheet" href="style.css?v=2">
+<link rel="stylesheet" href="style.css?v=3">
 </head>
 <body>
 <a class="skip" href="#main">Tới nội dung chính</a>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="#main"><img src="img/icon.png?v=2" alt="" width="34" height="34">Ngày Của Bé</a>
-    <nav aria-label="Trong trang"><a href="#chuc-nang">Chức năng</a><a href="#hoi-dap">Hỏi đáp</a><a href="#tac-gia">Tác giả</a></nav>
+    <nav aria-label="Trong trang"><a href="#cach-dung">Cách dùng</a><a href="#chuc-nang">Chức năng</a><a href="#hoi-dap">Hỏi đáp</a><a href="#tac-gia">Tác giả</a></nav>
     <a class="get" href="#tai">Tải app</a>
   </div>
   <div class="day" id="day" aria-hidden="true"><b class="hand"></b></div>
@@ -34,80 +34,122 @@
 <section class="part hero" data-at="2.23">
   <div class="wrap split">
     <div class="copy">
-      <span class="when">2 giờ 14 sáng</span>
-      <h1>Cữ trước, bé bú bên nào?</h1>
-      <p class="lead">Ngày Của Bé nhớ giúp bạn. Bấm một nút hoặc nói một câu là ghi xong, kể cả khi đang bế con.</p>
+      <span class="when">2 giờ 14 sáng, bé lại khóc</span>
+      <h1>Cữ trước, bé&nbsp;bú bên nào?</h1>
+      <p class="lead">Thiếu ngủ thì khó mà nhớ nổi. Ngày Của Bé là app tiếng Việt ghi lại việc chăm con, để lúc cần bạn mở ra là thấy.</p>
+      <a class="go" href="#van-de">Xem app giúp thế nào</a>
       <div class="stores" data-stores></div>
     </div>
     <div class="phone"><img src="img/night.jpg" width="644" height="1400" alt="Chế độ đêm: nền tối, ghi cữ trước cách 1 giờ 6 phút và các nút lớn Bú trái, Bú phải, Bú bình, Bé ngủ, Tã ướt, Tã bẩn"></div>
   </div>
 </section>
 
-<section class="part dawn" data-at="7.5">
+<section class="part trouble" id="van-de" data-at="5">
+  <div class="wrap">
+    <h2>Có con nhỏ, cả&nbsp;ngày phải trả lời những câu như thế</h2>
+    <ul class="asks">
+      <li><a href="#cu-bu"><span>Nửa đêm, bé khóc</span><q>Bé đói, hay vừa bú xong?</q></a></li>
+      <li><a href="#thuoc"><span>Bà gọi điện</span><q>Cháu uống thuốc chưa?</q></a></li>
+      <li><a href="#di-kham"><span>Ở phòng khám</span><q>Mấy hôm nay bé bú thế nào?</q></a></li>
+      <li><a href="#chi-tieu"><span>Cuối tháng</span><q>Tiền bỉm sữa hết bao nhiêu&nbsp;rồi?</q></a></li>
+    </ul>
+    <p class="scatter">Câu trả lời thì mỗi thứ một nơi: cữ bú ở trong đầu mẹ, đơn thuốc trong ngăn kéo, lịch tiêm trong sổ, tiền bỉm trong ghi chú điện thoại. Người phải nhớ hết thường chỉ có một, và người đó đang thiếu ngủ.</p>
+  </div>
+</section>
+
+<section class="part dawn" id="cach-dung" data-at="7.5">
   <div class="wrap split">
     <div class="copy">
-      <span class="when">7 giờ 30 sáng</span>
-      <h2>Nói một câu, app ghi ba việc</h2>
-      <p>Nói như đang kể với người nhà. Bạn xem lại rồi mới lưu.</p>
-    </div>
-    <figure class="say">
-      <blockquote>“<mark style="--c:var(--bottle)">Bú bình 90 lúc 2 giờ</mark>, <mark style="--c:var(--diaper)">thay tã ướt</mark>, <mark style="--c:var(--sleep)">ngủ từ 2 rưỡi</mark>”</blockquote>
-      <ul class="log">
-        <li style="--c:var(--bottle)"><span></span>Bú bình 90 ml<time>2:00</time></li>
-        <li style="--c:var(--diaper)"><span></span>Thay tã, ướt</li>
-        <li style="--c:var(--sleep)"><span></span>Bắt đầu ngủ<time>2:30</time></li>
-      </ul>
-    </figure>
-  </div>
-</section>
-
-<section class="part noon" data-at="10.25">
-  <div class="wrap split flip">
-    <div class="copy">
-      <span class="when">10 giờ 15, vừa đi khám về</span>
-      <h2>Chụp tờ giấy, khỏi gõ lại</h2>
-      <p>Đơn thuốc, sổ tiêm, phiếu siêu âm, kết quả xét nghiệm: app đọc và điền sẵn, bạn chỉ cần so lại.</p>
-    </div>
-    <div class="phone"><img loading="lazy" src="img/paper.jpg" width="644" height="1400" alt="Màn Chụp giấy tờ đã đọc một đơn thuốc mẫu: tên hai thuốc, cách dùng, số lượng và ngày hẹn tái khám"></div>
-  </div>
-</section>
-
-<section class="part after" data-at="14.33">
-  <div class="wrap pair">
-    <div>
-      <h2>Mẹ có một góc riêng</h2>
-      <p>Nước uống, giấc ngủ, tâm trạng, thuốc và những ngày ở cữ.</p>
-      <div class="phone peek"><img loading="lazy" src="img/mother.jpg" width="644" height="1400" alt="Tab Mẹ: ngày thứ 76 sau sinh, lượng nước đã uống, thuốc và ô chọn tâm trạng hôm nay"></div>
-    </div>
-    <div>
-      <h2>Đang mang thai cũng dùng được</h2>
-      <p>Theo dõi từng tuần thai. Bé chào đời, bấm một nút là chuyển sang chăm bé.</p>
-      <div class="phone peek"><img loading="lazy" src="img/preg.jpg" width="644" height="1400" alt="Màn thai kỳ mẫu: tuổi thai, số ngày tới ngày dự sinh và các mục theo dõi"></div>
-    </div>
-  </div>
-</section>
-
-<section class="part dusk" data-at="20">
-  <div class="wrap split flip">
-    <div class="copy">
-      <span class="when">8 giờ tối</span>
-      <h2>Cả nhà biết hôm nay của bé</h2>
-      <p>Bú mấy cữ, ngủ bao lâu, mai có lịch gì. Gửi ông bà qua Zalo, hoặc lưu thành PDF mang đi khám.</p>
+      <h2>Ghi một lần, cả&nbsp;nhà khỏi phải nhớ</h2>
+      <p>Ngày Của Bé gom mọi việc của bé và của mẹ về một chỗ.</p>
+      <ol class="steps">
+        <li><h3>Xong việc thì ghi</h3><p>Bấm một nút, nói một câu, hoặc chụp tờ giấy.</p></li>
+        <li><h3>App nhớ và nhắc</h3><p>Giờ cữ tới, giờ uống thuốc, ngày tiêm, ngày hẹn khám.</p></li>
+        <li><h3>Ai hỏi thì mở ra xem</h3><p>Hoặc gửi tóm tắt trong ngày cho ông bà qua Zalo.</p></li>
+      </ol>
     </div>
     <div class="phone"><img loading="lazy" src="img/today.jpg" width="644" height="1400" alt="Màn Hôm nay: cữ bú gần nhất, giờ cữ tới và các nút Nói để ghi, Bú mẹ, Bú bình, Thay tã, Ngủ"></div>
   </div>
 </section>
 
+<section class="part noon answers" data-at="10.25">
+  <div class="wrap">
+    <h2 class="lead-in">Giờ trả lời lại bốn câu lúc nãy</h2>
+
+    <div class="split answer" id="cu-bu">
+      <div class="copy">
+        <span class="when">“Bé đói, hay vừa bú xong?”</span>
+        <h3>Màn đầu tiên cho biết ngay</h3>
+        <p>Cữ gần nhất lúc nào, bú bên nào, cữ tới mấy giờ. Đang bế con thì nói một câu, app tách thành từng việc để bạn xem lại rồi lưu.</p>
+      </div>
+      <figure class="say">
+        <blockquote>“<mark style="--c:var(--bottle)">Bú bình 90 lúc 2 giờ</mark>, <mark style="--c:var(--diaper)">thay tã ướt</mark>, <mark style="--c:var(--sleep)">ngủ từ 2 rưỡi</mark>”</blockquote>
+        <ul class="log">
+          <li style="--c:var(--bottle)"><span></span>Bú bình 90 ml<time>2:00</time></li>
+          <li style="--c:var(--diaper)"><span></span>Thay tã, ướt</li>
+          <li style="--c:var(--sleep)"><span></span>Bắt đầu ngủ<time>2:30</time></li>
+        </ul>
+      </figure>
+    </div>
+
+    <div class="split flip answer" id="thuoc">
+      <div class="copy">
+        <span class="when">“Cháu uống thuốc chưa?”</span>
+        <h3>Đến giờ app nhắc, uống rồi thì đánh dấu</h3>
+        <p>Chụp đơn thuốc, app đọc tên và cách dùng để bạn khỏi gõ. So lại với tờ giấy rồi hãy lưu. Sổ tiêm, phiếu siêu âm, kết quả xét nghiệm cũng chụp được.</p>
+      </div>
+      <div class="phone peek"><img loading="lazy" src="img/paper.jpg" width="644" height="1400" alt="Màn Chụp giấy tờ đã đọc một đơn thuốc mẫu: tên hai thuốc, cách dùng, số lượng và ngày hẹn tái khám"></div>
+    </div>
+
+    <div class="split answer" id="di-kham">
+      <div class="copy">
+        <span class="when">“Mấy hôm nay bé bú thế nào?”</span>
+        <h3>Đưa bác sĩ xem số liệu từng ngày</h3>
+        <p>Bao nhiêu cữ, cách nhau bao lâu, ngủ mấy tiếng, lên bao nhiêu cân. Lưu thành PDF để in hoặc gửi trước khi đi khám.</p>
+      </div>
+      <div class="phone peek"><img loading="lazy" src="img/report.jpg" width="644" height="1400" alt="Báo cáo một ngày mẫu: 8 cữ bú mẹ, tổng 128 phút, cách nhau trung bình 2 giờ 42 phút"></div>
+    </div>
+
+    <div class="split flip answer" id="chi-tieu">
+      <div class="copy">
+        <span class="when">“Tiền bỉm sữa hết bao nhiêu rồi?”</span>
+        <h3>Gõ như ghi chú, app tự cộng</h3>
+        <p>Viết “bỉm 350k, sữa 1tr2” hoặc chụp tờ ghi chú. App tách từng khoản, cộng theo tháng và theo nhóm.</p>
+      </div>
+      <div class="phone peek"><img loading="lazy" src="img/money.jpg" width="644" height="1400" alt="Màn Thu chi mẫu: tổng chi trong tháng, số khoản chi, món cần mua và nút Đọc ghi chú"></div>
+    </div>
+  </div>
+</section>
+
+<section class="part after" data-at="19">
+  <div class="wrap">
+    <h2 class="lead-in">Không chỉ lo cho bé</h2>
+    <div class="pair">
+      <div>
+        <h3>Mẹ sau sinh</h3>
+        <p>Nước uống, giấc ngủ, tâm trạng, thuốc và những ngày ở cữ. Mẹ có một góc riêng.</p>
+        <div class="phone peek"><img loading="lazy" src="img/mother.jpg" width="644" height="1400" alt="Tab Mẹ: ngày thứ 76 sau sinh, lượng nước đã uống, thuốc và ô chọn tâm trạng hôm nay"></div>
+      </div>
+      <div>
+        <h3>Mẹ đang mang thai</h3>
+        <p>Theo dõi từng tuần thai, siêu âm, lịch khám. Bé chào đời, bấm một nút là chuyển sang chăm bé.</p>
+        <div class="phone peek"><img loading="lazy" src="img/preg.jpg" width="644" height="1400" alt="Màn thai kỳ mẫu: tuổi thai, số ngày tới ngày dự sinh và các mục theo dõi"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="part all" id="chuc-nang" data-at="22">
   <div class="wrap">
-    <h2>App làm được gì</h2>
+    <h2>Tất cả những gì app làm được</h2>
+    <p class="under">Dùng tới đâu mở tới đó, không cần học hết từ đầu.</p>
     <div class="groups">
       <details style="--c:var(--feed)"><summary><h3>Bé ăn, bé ngủ</h3><span>Bú, tã, giấc ngủ, ăn dặm</span></summary><ul><li>Bấm giờ bú từng bên, nhớ bên lần sau</li><li>Bú bình, hút sữa, kho sữa trữ</li><li>Tã, giấc ngủ, tắm, nằm sấp</li><li>21 âm thanh ru ngủ, hẹn giờ tắt</li><li>Món ăn dặm và phản ứng của bé</li><li>Sinh đôi: ghi cho cả hai cùng lúc</li></ul></details>
       <details style="--c:var(--bottle)"><summary><h3>Sức khỏe của bé</h3><span>Lịch tiêm, cân nặng, thuốc</span></summary><ul><li>Lịch tiêm, nhắc trước ngày hẹn</li><li>Cân nặng, chiều dài so với chuẩn WHO</li><li>Thuốc theo giờ, theo đợt</li><li>Nhiệt độ, mọc răng</li><li>Câu hỏi để dành hỏi bác sĩ</li><li>Dấu hiệu cần đi khám ngay</li></ul></details>
       <details style="--c:var(--mother)"><summary><h3>Cho mẹ</h3><span>Hồi phục, thuốc, lịch khám</span></summary><ul><li>Nước uống, giấc ngủ, tâm trạng</li><li>Nhắc uống thuốc, lịch tái khám</li><li>Cân nặng, huyết áp</li><li>Việc ở cữ theo từng ngày</li><li>Thực đơn sau sinh</li></ul></details>
       <details style="--c:var(--sleep)"><summary><h3>Mang thai</h3><span>Tuần thai, siêu âm, cơn gò</span></summary><ul><li>Bé lớn thế nào qua từng tuần</li><li>Ảnh và số đo các lần siêu âm</li><li>Kết quả xét nghiệm</li><li>Đếm cử động thai, bấm giờ cơn gò</li><li>Danh sách đồ đi sinh</li></ul></details>
       <details style="--c:var(--diaper)"><summary><h3>Giữ kỷ niệm</h3><span>Album, video, thiệp ảnh</span></summary><ul><li>Album tự xếp theo tháng tuổi</li><li>Video có nhạc từ ảnh bạn chọn</li><li>Thiệp ảnh ghi tên và tuổi bé</li><li>So ảnh trước và nay</li><li>Gợi ý kiểu ảnh hợp tuổi bé</li><li>Những lần đầu, đầy tháng, 100 ngày</li></ul></details>
-      <details style="--c:var(--clay)"><summary><h3>Cả nhà</h3><span>Nói để ghi, thu chi, báo cáo</span></summary><ul><li>Ghi bằng giọng nói, Siri, tiện ích</li><li>Chụp giấy tờ để khỏi gõ</li><li>Chuông báo việc cần để ý</li><li>Biết ai cho bé ăn, ai thay tã</li><li>Thu chi, đồ cần mua, tiền thăm bé</li><li>Báo cáo PDF, sao lưu ra tệp</li></ul></details>
+      <details style="--c:var(--clay)"><summary><h3>Cả nhà</h3><span>Nói để ghi, thu chi, báo cáo</span></summary><ul><li>Ghi bằng giọng nói, Siri, tiện ích</li><li>Chụp giấy tờ để khỏi gõ</li><li>Chuông báo việc cần để ý</li><li>Biết ai cho bé ăn, ai thay tã</li><li>Thu chi, bỉm còn lại, đồ cần mua</li><li>Thẻ gửi bé cho người trông hộ</li><li>Báo cáo PDF, sao lưu ra tệp</li></ul></details>
     </div>
   </div>
 </section>
@@ -132,7 +174,7 @@
 
     <div class="end" id="tai">
       <div>
-        <h2>Đêm nay đỡ phải nhớ</h2>
+        <h2>Đêm nay, để app nhớ giúp</h2>
         <div class="stores" data-stores></div>
       </div>
       <figure class="qr"><img src="img/qr.svg" width="180" height="180" alt="Mã QR mở trang tải Ngày Của Bé"><figcaption>Quét để tải app</figcaption></figure>

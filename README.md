@@ -8,3 +8,4 @@ Trang tĩnh, không cần cài gì: mở `index.html` là xem được.
 - **Mã QR:** `img/qr.svg` trỏ tới `tai.html`. Trang đó tự chuyển sang đúng cửa hàng khi `links.js` có link, nên không phải làm lại mã.
 - **Quyền riêng tư:** `privacy.html`. Trước khi đưa app lên cửa hàng, điền địa chỉ liên hệ ở mục 7.
 - **Ảnh màn hình:** trong `img/`, chụp từ dữ liệu mẫu.
+- **Mạch trang:** câu hỏi lúc 2 giờ sáng, bốn câu hay bị hỏi, cách dùng ba bước, trả lời lại từng câu, mẹ và thai kỳ, toàn bộ chức năng, quyền riêng tư, tải app.

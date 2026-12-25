@@ -17,14 +17,14 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:wght@400;500;600&family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&display=swap">
-<link rel="stylesheet" href="style.css?v=3">
+<link rel="stylesheet" href="style.css?v=4">
 </head>
 <body>
 <a class="skip" href="#main">Tới nội dung chính</a>
 <header class="top">
   <div class="wrap bar">
     <a class="brand" href="#main"><img src="img/icon.png?v=2" alt="" width="34" height="34">Ngày Của Bé</a>
-    <nav aria-label="Trong trang"><a href="#cach-dung">Cách dùng</a><a href="#chuc-nang">Chức năng</a><a href="#hoi-dap">Hỏi đáp</a><a href="#tac-gia">Tác giả</a></nav>
+    <nav aria-label="Trong trang"><a href="#cach-dung">Cách dùng</a><a href="#thiet-bi">Thiết bị</a><a href="#chuc-nang">Chức năng</a><a href="#hoi-dap">Hỏi đáp</a><a href="#tac-gia">Tác giả</a></nav>
     <a class="get" href="#tai">Tải app</a>
   </div>
   <div class="day" id="day" aria-hidden="true"><b class="hand"></b></div>
@@ -148,6 +148,33 @@
   </div>
 </section>
 
+<section class="part devices" id="thiet-bi" data-at="20.5">
+  <div class="wrap">
+    <h2 class="lead-in">Tiện tay máy nào, ghi máy đó</h2>
+
+    <div class="split answer" id="apple-watch">
+      <div class="copy">
+        <span class="when">Tay đang bế con?</span>
+        <h3>Ghi ngay trên Apple&nbsp;Watch</h3>
+        <p>Bú bình, bú mẹ, thay tã, ngủ, dậy: chạm trên cổ tay là vào nhật ký ở iPhone. iPhone để phòng khác, đồng hồ giữ lại rồi gửi sau. Bấm nhầm thì hoàn tác.</p>
+      </div>
+      <div class="watch"><img loading="lazy" src="img/watch.jpg" width="416" height="496" alt="App trên Apple Watch với bé mẫu: bú bình 1 giờ 34 phút trước, tã 39 phút trước, nút Bú bình và Bú mẹ"></div>
+    </div>
+
+    <div class="answer" id="iphone-duo">
+      <div class="copy">
+        <span class="when">Dùng iPhone Duo?</span>
+        <h3>Gập hay mở đều vừa</h3>
+        <p>Gập lại, các nút dồn về cạnh phải. Mở ra, nhật ký và thu chi trải rộng cả màn. Đang xem dở mà gập máy, bạn vẫn ở đúng chỗ cũ.</p>
+      </div>
+      <div class="duo">
+        <div class="fold open"><img loading="lazy" src="img/duo-open.jpg" width="1400" height="985" alt="Màn Hôm nay trên iPhone Duo khi mở: thẻ cữ bú gần nhất, Trợ lý và các nút ghi trải rộng, thanh tab ở cạnh phải"></div>
+        <div class="fold shut"><img loading="lazy" src="img/duo-closed.jpg" width="700" height="1018" alt="Cũng màn Hôm nay trên iPhone Duo khi gập, các nút xếp gọn trong màn nhỏ"></div>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section class="part all" id="chuc-nang" data-at="22">
   <div class="wrap">
     <h2>Tất cả những gì app làm được</h2>
@@ -174,7 +201,7 @@
 
     <div class="faq" id="hoi-dap">
       <h2>Hỏi đáp</h2>
-      <details><summary>Máy nào cài được?</summary><p>iPhone chạy iOS 18 trở lên. Bản Android sẽ có sau.</p></details>
+      <details><summary>Máy nào cài được?</summary><p>iPhone chạy iOS 18 trở lên, gồm cả iPhone Duo. Có thêm app cho Apple Watch chạy watchOS 10 trở lên. Bản Android sẽ có sau.</p></details>
       <details><summary>Hai vợ chồng dùng hai máy có thấy chung không?</summary><p>Chưa, nếu hai người dùng hai Apple ID. Bạn có thể dùng chung một máy và ghi tên người làm, hoặc gửi tóm tắt ngày cho nhau.</p></details>
       <details><summary>Đổi điện thoại có mất dữ liệu không?</summary><p>Không, nếu bạn sao lưu trước. Vào Cài đặt, chọn Sao lưu để lưu ra một tệp, rồi khôi phục trên máy mới. Bật Đồng bộ iCloud thì nhật ký hằng ngày và ảnh kỷ niệm tự có trên máy mới cùng Apple ID; phần sức khỏe vẫn cần tệp sao lưu.</p></details>
       <details><summary>Có gì được gửi ra khỏi máy không?</summary><p>Có ba trường hợp, đều chỉ chạy khi bạn dùng tới. Khi bạn nói với Trợ lý mà iPhone chưa nhận được tiếng Việt ngay trên máy, tiếng nói được gửi tới Apple để chép thành chữ. Khi bạn bật Thời tiết theo vị trí, app gửi vị trí gần đúng (khoảng 1 km) tới dịch vụ Open-Meteo. App không lưu lại tiếng nói hay vị trí. Khi bạn bật Đồng bộ iCloud, nhật ký hằng ngày và ảnh kỷ niệm được lưu thêm trên iCloud của chính bạn; phần sức khỏe thì không.</p></details>

@@ -108,6 +108,16 @@ nav a,footer a{text-decoration:none}nav a:hover,footer a:hover{text-decoration:u
 .phone.peek img{border-radius:38px 38px 0 0}
 .under{margin-top:.9rem;color:var(--ink-2)}
 
+/* Apple Watch và iPhone Duo. Hai màn của Duo cao bằng nhau, tỉ lệ rộng 951 : 466 như máy thật. */
+.devices{background:linear-gradient(#fdeef0,#fff)}
+.watch{position:relative;width:min(250px,62vw);margin-inline:auto;padding:16px;border-radius:68px;background:#0d090f;box-shadow:0 30px 60px -20px rgb(42 20 20/.45)}
+.watch::before{content:"";position:absolute;right:-9px;top:27%;width:10px;height:44px;border-radius:0 6px 6px 0;background:#3a2f36}
+.watch img{width:100%;border-radius:52px}
+.duo{display:flex;align-items:flex-start;gap:clamp(1rem,2.5vw,2rem);margin-top:2.6rem}
+.fold{padding:9px;border-radius:32px;background:#0d090f;box-shadow:0 30px 60px -20px rgb(42 20 20/.45)}
+.fold img{width:100%;border-radius:24px}
+.fold.open{flex:951 1 0}.fold.shut{flex:466 1 0}
+
 /* Câu nói tách thành ba lần ghi */
 .say{margin:0}
 .say blockquote{margin:0;font-family:var(--display);font-size:clamp(1.5rem,3vw,2.1rem);line-height:1.35;font-weight:600}
@@ -162,6 +172,8 @@ footer .wrap{display:flex;flex-wrap:wrap;gap:.6rem 2rem;justify-content:space-be
   footer{padding-bottom:5.5rem}
   .groups{grid-template-columns:1fr 1fr;gap:0 1.6rem}
   .promise{grid-template-columns:1fr;gap:1.4rem}
+  .duo{flex-direction:column;gap:1.4rem}
+  .fold.open,.fold.shut{flex:none}.fold.open{width:100%}.fold.shut{width:min(300px,72vw);align-self:center}
 }
 @media (max-width:560px){.groups{grid-template-columns:1fr}}
 @media (max-width:420px){.store{flex:1 1 100%}}

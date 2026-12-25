@@ -11,5 +11,5 @@ window.AUTHOR = {
   github: "https://github.com/hoangitc500",
   feedback: "https://github.com/hoangitc500/ngaycuabe/issues",
   facebook: "",
-  email: ""
+  email: "hoangitc500@gmail.com"
 };
